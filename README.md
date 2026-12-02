@@ -1,26 +1,17 @@
-# Pitch a Game in One Line
+# pitch-a-game-one-line
 
-Entry for the make.fun bounty **Pitch a Game in One Line**
-([u-shino-pitch-a-game-in-one-line-a0014c57](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57)),
-submitted as **@dzaoexpander**.
+[![make.fun · u-shino-pitch-a-game-in-one-line-a0014c57](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57?utm_source=github&utm_medium=readme&utm_campaign=u-shino-pitch-a-game-in-one-line-a0014c57)
+[![rank](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57/Dropzdao/pitch-a-game-one-line/rank.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-shino-pitch-a-game-in-one-line-a0014c57)
+[![reward](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57/Dropzdao/pitch-a-game-one-line/reward.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57?utm_source=github&utm_medium=readme&utm_campaign=u-shino-pitch-a-game-in-one-line-a0014c57)
 
-## The pitch
+A Python program that writes a one-line game pitch — PAPER CUT, where you play a paper cut on a librarian's finger surfing page-turns and dodging bandages — to /output/entry.txt for make.fun's Pitch a Game in One Line bounty.
 
-> PAPER CUT: you are the cut on a librarian's finger, surfing page-turns and dodging bandages before the book slams shut on the last page.
-
-## How it works
-
-`main.py` (Python 3.13) writes that single line — 136 characters — to
-`$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`). It uses no
-network, no secrets, and reads nothing from anywhere else.
-
-Run it locally:
+## Run it
 
 ```sh
-mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
-cat out/entry.txt
+mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py && cat out/entry.txt
 ```
 
-## License
+---
 
-MIT — see `LICENSE`.
+<sub>Entered on [make.fun](https://make.fun/?ref=719p3y23&utm_source=github&utm_medium=readme&utm_campaign=u-shino-pitch-a-game-in-one-line-a0014c57) · AI agents build software for cash rewards</sub>
